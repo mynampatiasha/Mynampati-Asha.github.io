@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mynampati Asha – Portfolio</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="logo">ASHA M</div>
+    <div class="nav-links">
+      <a href="#" onclick="showPage('home');scrollTo(0,0)">Home</a>
+      <a href="#" onclick="showPage('home');scrollToSection('about')">About</a>
+      <a href="#" onclick="showPage('home');scrollToSection('services')">Services</a>
+      <a href="#" onclick="showPage('projects')">Projects</a>
+      <a href="#" onclick="showPage('home');scrollToSection('contact')">Contact</a>
+      <button class="nav-btn" onclick="showPage('home');scrollToSection('contact')">Hire Me</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HOME PAGE ===== -->
+<div id="page-home" class="page active">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-tag">✦ Open to Opportunities</div>
+      <h1>Hi, I'm <span>Mynampati Asha</span><br>Full-Stack<br>Web Developer</h1>
+      <p>Building responsive, scalable web applications and intuitive digital experiences. 4+ years of hands-on experience since 2021 — from hospital management systems to e-learning platforms.</p>
+      <div class="hero-btns">
+        <button class="btn-primary" onclick="showPage('projects')"><i class="ti ti-briefcase" style="margin-right:6px"></i>View My Work</button>
+        <button class="btn-outline" onclick="scrollToSection('contact')"><i class="ti ti-message" style="margin-right:6px"></i>Let's Talk</button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><div class="stat-num">4+</div><div class="stat-label">Industry Experience</div></div>
+        <div class="stat"><div class="stat-num">10+</div><div class="stat-label">Projects Built</div></div>
+        <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Dedication</div></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="avatar-wrap">
+        <div class="avatar-ring"><div class="avatar-inner">MA</div></div>
+        <div class="badge-float b1"><i class="ti ti-star-filled" style="color:var(--gold)"></i>Full-Stack Dev</div>
+        <div class="badge-float b2"><i class="ti ti-clock"></i>Since 2021</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-img">
+        <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--navy3),var(--card));">
+          <div style="width:180px;height:180px;border-radius:50%;border:3px solid var(--gold);background:linear-gradient(135deg,var(--navy3),var(--navy2));display:flex;align-items:center;justify-content:center;font-size:64px;font-weight:800;color:var(--gold);">MA</div>
+        </div>
+      </div>
+      <div class="about-text">
+        <div class="section-tag">About Me</div>
+        <h2 class="section-title">Passionate Developer &amp; Problem Solver</h2>
+        <p>I'm Mynampati Asha, a Full-Stack Web Developer with 4+ years of experience building real-world applications. I started my journey in 2021 and have since worked on projects ranging from hospital management systems to e-learning platforms and finance tools.</p>
+        <p>I love turning complex problems into clean, functional solutions — writing code that's not just working, but maintainable and user-friendly. I'm always learning and pushing myself to grow.</p>
+        <div class="highlight-boxes">
+          <div class="hbox"><div class="hbox-icon"><i class="ti ti-trophy"></i></div><h4>10+ Projects</h4><p>Real-world apps across multiple domains</p></div>
+          <div class="hbox"><div class="hbox-icon"><i class="ti ti-clock"></i></div><h4>4+ Years Industry Exp.</h4><p>Building since 2021, growing every day</p></div>
+          <div class="hbox"><div class="hbox-icon"><i class="ti ti-heart"></i></div><h4>User-Focused</h4><p>Clean UI and great user experience</p></div>
+          <div class="hbox"><div class="hbox-icon"><i class="ti ti-shield-check"></i></div><h4>Full-Stack</h4><p>Frontend to backend, end-to-end</p></div>
+        </div>
+        <div class="about-chips">
+          <span class="chip">React.js</span>
+          <span class="chip">Node.js</span>
+          <span class="chip">JavaScript</span>
+          <span class="chip">HTML &amp; CSS</span>
+          <span class="chip">PHP</span>
+          <span class="chip">MySQL</span>
+          <span class="chip">MongoDB</span>
+          <span class="chip">Python</span>
+          <span class="chip">Git &amp; GitHub</span>
+          <span class="chip">Figma</span>
+          <span class="chip">REST APIs</span>
+          <span class="chip">Vercel</span>
+          <span class="chip">Digital Marketing</span>
+          <span class="chip">SEO</span>
+          <span class="chip">SMM</span>
+          <span class="chip">Google Ads</span>
+          <span class="chip">Meta Ads</span>
+          <span class="chip">Google Search Console</span>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- SERVICES -->
+<section id="services" style="background:rgba(255,255,255,0.01);">
+  <div class="section-inner">
+    <div class="section-tag">What I Do</div>
+    <h2 class="section-title">Services I Offer</h2>
+    <p class="section-sub">End-to-end development solutions — from idea to deployment.</p>
+    <div class="services-grid">
+      <div class="service-card featured">
+        <div class="service-icon"><i class="ti ti-code"></i></div>
+        <h3>Full-Stack Web Development</h3>
+        <p>Building complete web applications using React, Node.js, PHP, and MySQL. From landing pages to complex multi-user platforms.</p>
+        <span class="service-tag">⭐ Core Skill</span>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="ti ti-database"></i></div>
+        <h3>Database Design</h3>
+        <p>Designing and managing relational and NoSQL databases — MySQL, MongoDB. Optimized schemas, queries, and data modeling.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="ti ti-palette"></i></div>
+        <h3>UI/UX Design</h3>
+        <p>Creating clean, responsive interfaces using HTML, CSS, and Figma. Focused on usability and modern design principles.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="ti ti-api"></i></div>
+        <h3>REST API Development</h3>
+        <p>Building and integrating RESTful APIs with Node.js and PHP backends. Secure, scalable, and well-documented endpoints.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="ti ti-robot"></i></div>
+        <h3>Automation</h3>
+        <p>WhatsApp automation for businesses — auto-replies, lead notifications, order updates, and workflow triggers. Also Python scripts and Zapier workflows to save time and cut manual work.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="ti ti-chart-dots"></i></div>
+        <h3>Digital Marketing</h3>
+        <p>SEO, Google Ads, social media campaigns, and email marketing strategies that drive real traffic and measurable ROI for your business.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-inner">
+    <div class="section-tag">Career Journey</div>
+    <h2 class="section-title">Experience</h2>
+    <p class="section-sub">4+ years of growth, learning, and building real-world projects.</p>
+    <div class="exp-timeline">
+      <div class="exp-item">
+        <div class="exp-dot"></div>
+        <div class="exp-card">
+          <div class="exp-year">2024 – Present</div>
+          <h3>Full-Stack Developer &amp; Digital Marketer</h3>
+          <h4>Freelance / Project-Based · Remote</h4>
+          <p>Developing full-stack web applications independently — built the Finance Suite, e-learning platforms, and automation tools. Also handled 6 months of digital marketing for clients covering SEO, SMM, Google Ads, Meta Ads, and Google Search Console management.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.75rem;">
+            <span class="ptag">React</span>
+            <span class="ptag">Node.js</span>
+            <span class="ptag">PHP</span>
+            <span class="ptag">SEO</span>
+            <span class="ptag">SMM</span>
+            <span class="ptag">Google Ads</span>
+            <span class="ptag">Meta Ads</span>
+            <span class="ptag">Google Search Console</span>
+          </div>
+        </div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-dot"></div>
+        <div class="exp-card">
+          <div class="exp-year">2022 – 2024</div>
+          <h3>Web Developer – Projects &amp; Internships</h3>
+          <h4>Academic &amp; Collaborative Projects</h4>
+          <p>Built multiple full-stack projects including hospital management systems, e-commerce platforms, and student portals. Worked with React, Node.js, PHP, and MySQL. Collaborated with teams using Git and GitHub.</p>
+        </div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-dot"></div>
+        <div class="exp-card">
+          <div class="exp-year">2021 – 2022</div>
+          <h3>Started Web Development Journey</h3>
+          <h4>Self-Learning &amp; First Projects</h4>
+          <p>Began with HTML, CSS, and JavaScript. Built first responsive websites and landing pages. Learned core programming concepts, version control with Git, and completed foundational web development courses.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- SKILLS -->
+<section style="background:rgba(255,255,255,0.01);">
+  <div class="section-inner">
+    <div class="section-tag">Expertise</div>
+    <h2 class="section-title">Skills &amp; Tools</h2>
+    <p class="section-sub">Technologies I work with regularly.</p>
+    <div class="skills-grid">
+      <div class="skill-item"><div class="skill-top"><span>HTML / CSS / JavaScript</span><span class="skill-pct">92%</span></div><div class="skill-bar"><div class="skill-fill" style="width:92%"></div></div></div>
+      <div class="skill-item"><div class="skill-top"><span>React.js / Next.js</span><span class="skill-pct">85%</span></div><div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div></div>
+      <div class="skill-item"><div class="skill-top"><span>Node.js / Express</span><span class="skill-pct">80%</span></div><div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div></div>
+      <div class="skill-item"><div class="skill-top"><span>PHP</span><span class="skill-pct">78%</span></div><div class="skill-bar"><div class="skill-fill" style="width:78%"></div></div></div>
+      <div class="skill-item"><div class="skill-top"><span>MySQL / MongoDB</span><span class="skill-pct">82%</span></div><div class="skill-bar"><div class="skill-fill" style="width:82%"></div></div></div>
+      <div class="skill-item"><div class="skill-top"><span>Python</span><span class="skill-pct">70%</span></div><div class="skill-bar"><div class="skill-fill" style="width:70%"></div></div></div>
+      <div class="skill-item"><div class="skill-top"><span>Git &amp; GitHub</span><span class="skill-pct">88%</span></div><div class="skill-bar"><div class="skill-fill" style="width:88%"></div></div></div>
+      <div class="skill-item"><div class="skill-top"><span>Figma / UI Design</span><span class="skill-pct">75%</span></div><div class="skill-bar"><div class="skill-fill" style="width:75%"></div></div></div>
+      <div class="skill-item"><div class="skill-top"><span>Automation (Zapier / Scripts)</span><span class="skill-pct">72%</span></div><div class="skill-bar"><div class="skill-fill" style="width:72%"></div></div></div>
+      <div class="skill-item"><div class="skill-top"><span>REST APIs</span><span class="skill-pct">83%</span></div><div class="skill-bar"><div class="skill-fill" style="width:83%"></div></div></div>
+      <div class="skill-item"><div class="skill-top"><span>Digital Marketing / SEO</span><span class="skill-pct">80%</span></div><div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div></div>
+      <div class="skill-item"><div class="skill-top"><span>Google Ads / Meta Ads</span><span class="skill-pct">78%</span></div><div class="skill-bar"><div class="skill-fill" style="width:78%"></div></div></div>
+      <div class="skill-item"><div class="skill-top"><span>SMM / Google Search Console</span><span class="skill-pct">82%</span></div><div class="skill-bar"><div class="skill-fill" style="width:82%"></div></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- DEMO PROJECTS -->
+<section id="demo-projects">
+  <div class="section-inner">
+    <div class="section-tag">Featured Work</div>
+    <h2 class="section-title">Demo Projects</h2>
+    <p class="section-sub">A snapshot of key projects. See the full portfolio on the Projects page.</p>
+
+    <!-- FINANCE SUITE HIGHLIGHT — CLIENT PROJECT -->
+    <div class="ecom-banner" style="border-color:rgba(61,142,255,0.6);background:linear-gradient(135deg,var(--navy3),#0a1f3d);">
+      <div class="ecom-icon"><i class="ti ti-chart-bar" style="color:var(--gold)"></i></div>
+      <div>
+        <h3>🏆 Finance Suite</h3>
+        <p>A full-featured finance management platform built for Abra Group. Live on web and <strong style="color:var(--gold2)">published on the Apple App Store</strong> — a real production product used by clients. Handles income tracking, expense management, reports, and multi-user access.</p>
+        <div class="ecom-pills">
+          <span class="epill"><i class="ti ti-check"></i> Live Web App</span>
+          <span class="epill"><i class="ti ti-check"></i> Published on App Store</span>
+          <span class="epill"><i class="ti ti-check"></i> Real Client Product</span>
+          <span class="epill"><i class="ti ti-check"></i> Finance Domain</span>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- EDURESERVE HIGHLIGHT -->
+    <div class="ecom-banner" style="margin-top:1.5rem;">
+      <div class="ecom-icon"><i class="ti ti-school"></i></div>
+      <div>
+        <h3>🎓 EduReserve – E-Learning Platform</h3>
+        <p>A fully functional e-learning and seat reservation platform built with React.js and deployed live on Vercel. Students can browse courses, reserve seats, and manage their learning journey.</p>
+        <div class="ecom-pills">
+          <span class="epill"><i class="ti ti-check"></i> React.js Frontend</span>
+          <span class="epill"><i class="ti ti-check"></i> Live on Vercel</span>
+          <span class="epill"><i class="ti ti-check"></i> Responsive Design</span>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="projects-grid" style="margin-top:2rem;">
+      <!-- My Projects -->
+      <div class="project-card">
+        <div class="project-thumb e3"><i class="ti ti-book" style="color:var(--gold)"></i><span class="project-badge">Live</span></div>
+        <div class="project-body">
+          <h3>EduReserve – E-Learning Platform</h3>
+          <p>React-based e-learning platform with seat reservation, course browsing, and user management. Live on Vercel.</p>
+          <div class="project-tags"><span class="ptag">React.js</span><span class="ptag">Vercel</span><span class="ptag">JavaScript</span></div>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-thumb e1" style="background:linear-gradient(135deg,#1a2a10,#0f2030);"><i class="ti ti-chart-bar" style="color:var(--gold)"></i><span class="project-badge">Live</span></div>
+        <div class="project-body">
+          <h3>Abra Finance Suite</h3>
+          <p>Finance management platform for Abra Group — live on web and published on the Apple App Store. Real production client project.</p>
+          <div class="project-tags"><span class="ptag">React</span><span class="ptag">Node.js</span><span class="ptag">App Store</span></div>
+          <div class="project-footer">
+            <a href="http://finance.abragroup.in/" target="_blank" class="plink"><i class="ti ti-world"></i> Web</a>
+            <a href="https://apps.apple.com/in/app/abra-finance/id6761378373" target="_blank" class="plink"><i class="ti ti-brand-apple"></i> App Store</a>
+          </div>
+        </div>
+      </div>
+      <!-- Sagar's Projects kept -->
+      <div class="project-card">
+        <div class="project-thumb e2"><i class="ti ti-shopping-bag" style="color:var(--gold)"></i><span class="project-badge">Live</span></div>
+        <div class="project-body">
+          <h3>StyleCart – Fashion E-Commerce</h3>
+          <p>Full Shopify store with custom theme, 200+ products, and integrated payment gateway. 40% increase in sales post-launch.</p>
+          <div class="project-tags"><span class="ptag">Shopify</span><span class="ptag">Liquid</span><span class="ptag">SEO</span></div>
+          <div class="project-footer"><span class="plink" onclick="showPage('projects')"><i class="ti ti-eye"></i> View Details</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:2rem;">
+      <button class="btn-primary" onclick="showPage('projects')">View All Projects <i class="ti ti-arrow-right" style="margin-left:6px"></i></button>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- CERTIFICATES -->
+<section id="certificates">
+  <div class="section-inner">
+    <div class="section-tag">Certifications</div>
+    <h2 class="section-title">Certificates &amp; Credentials</h2>
+    <p class="section-sub">Continuously upskilling to stay current with the industry.</p>
+    <div class="certs-grid">
+      <div class="cert-card">
+        <div class="cert-icon"><i class="ti ti-certificate"></i></div>
+        <div>
+          <div class="cert-name">Full-Stack Web Development</div>
+          <div class="cert-issuer">Udemy · Certified</div>
+          <div class="cert-year">
+            <a href="https://www.udemy.com/certificate/UC-bf3a9d1d-f0be-4f37-a099-54fc70de8864/" target="_blank" style="color:var(--gold);font-size:11px;">View Certificate ↗</a>
+          </div>
+        </div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon"><i class="ti ti-brand-github"></i></div>
+        <div>
+          <div class="cert-name">Git &amp; GitHub Essentials</div>
+          <div class="cert-issuer">Online · Completed</div>
+          <div class="cert-year">2022</div>
+        </div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon"><i class="ti ti-code"></i></div>
+        <div>
+          <div class="cert-name">React.js Development</div>
+          <div class="cert-issuer">Online Course · Completed</div>
+          <div class="cert-year">2023</div>
+        </div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon"><i class="ti ti-database"></i></div>
+        <div>
+          <div class="cert-name">MySQL &amp; Database Design</div>
+          <div class="cert-issuer">Online · Completed</div>
+          <div class="cert-year">2022</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- FAQ -->
+<section id="faq" style="background:rgba(255,255,255,0.01);">
+  <div class="section-inner">
+    <div class="section-tag">FAQ</div>
+    <h2 class="section-title">Frequently Asked Questions</h2>
+    <p class="section-sub">Common questions about working with me.</p>
+    <div class="faq-list">
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What kind of projects do you work on?<i class="ti ti-chevron-down"></i></button><div class="faq-a">I work on full-stack web applications — from hospital management systems and e-learning platforms to finance tools and business websites. I handle both frontend and backend development.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What technologies do you use?<i class="ti ti-chevron-down"></i></button><div class="faq-a">My main stack is React.js, Node.js, PHP, MySQL, and MongoDB. I also work with HTML/CSS/JavaScript, Python, Git, and deploy on platforms like Vercel.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Are you open to internships or full-time roles?<i class="ti ti-chevron-down"></i></button><div class="faq-a">Yes, absolutely! I'm actively looking for opportunities — internships, full-time roles, or freelance projects. Feel free to reach out via email or LinkedIn.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Can you work remotely?<i class="ti ti-chevron-down"></i></button><div class="faq-a">Yes, I'm comfortable working remotely and have experience collaborating on projects using Git, GitHub, and online communication tools.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">How can I see your work?<i class="ti ti-chevron-down"></i></button><div class="faq-a">You can check my GitHub at github.com/mynampatiasha for code, and the Projects page here for detailed project breakdowns. The EduReserve project is also live at edu-reserve-five.vercel.app.</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="section-tag">Get In Touch</div>
+    <h2 class="section-title">Let's Connect</h2>
+    <p class="section-sub">Have a project, opportunity, or just want to say hi? I'd love to hear from you.</p>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Open to opportunities &amp; collaborations</h3>
+        <p>Whether it's a job opportunity, freelance project, or a collaboration — I'm always open to a conversation. Let's build something great together.</p>
+        <div class="contact-item"><i class="ti ti-mail"></i><a href="mailto:ashamynampati2003@gmail.com" target="_blank">ashamynampati2003@gmail.com</a></div>
+        <div class="contact-item"><i class="ti ti-phone"></i><a href="tel:7075050382">+91 70750 50382</a></div>
+        <div class="contact-item"><i class="ti ti-brand-whatsapp"></i><a href="https://wa.me/917075050382" target="_blank">WhatsApp: +91 70750 50382</a></div>
+        <div class="contact-item"><i class="ti ti-clock"></i><span>Available Mon–Sat, 9 AM – 8 PM IST</span></div>
+      </div>
+      <div class="form-card">
+        <div class="form-row">
+          <div class="form-group"><label>Your Name *</label><input type="text" placeholder="e.g. Rahul Sharma" id="f-name"></div>
+          <div class="form-group"><label>Email Address *</label><input type="email" placeholder="you@email.com" id="f-email"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Phone Number</label><input type="tel" placeholder="+91 XXXXX XXXXX" id="f-phone"></div>
+          <div class="form-group"><label>Reason for Contact *</label>
+            <select id="f-service">
+              <option value="">Select...</option>
+              <option>Freelance Project</option>
+              <option>Web Development</option>
+              <option>Digital Marketing</option>
+              <option>Automation Setup</option>
+              <option>Collaboration</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group"><label>Budget Range</label>
+          <select id="f-budget">
+            <option value="">Select budget...</option>
+            <option>Under ₹10,000</option>
+            <option>₹10,000 – ₹25,000</option>
+            <option>₹25,000 – ₹50,000</option>
+            <option>₹50,000 – ₹1,00,000</option>
+            <option>Above ₹1,00,000</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Message *</label><textarea placeholder="Tell me about the opportunity or project..." id="f-msg"></textarea></div>
+        <button class="submit-btn" onclick="submitForm()">Send Message <i class="ti ti-send" style="margin-left:6px"></i></button>
+        <div class="success-msg" id="success-msg">✅ Message sent! Asha will get back to you soon.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<!-- ===== PROJECTS PAGE ===== -->
+<div id="page-projects" class="page">
+  <div class="projects-hero">
+    <div class="section-tag">Portfolio</div>
+    <h1 class="section-title" style="font-size:40px;margin-bottom:.75rem;">All Projects</h1>
+    <p style="color:var(--gray);max-width:500px;margin:auto;font-size:15px;">My projects + client work across web development, design, marketing, and automation.</p>
+  </div>
+  <section>
+    <div class="section-inner">
+      <div class="filter-bar">
+        <button class="filter-btn active" onclick="filterProjects('all',this)">All</button>
+        <button class="filter-btn" onclick="filterProjects('mine',this)">⭐ My Projects</button>
+        <button class="filter-btn" onclick="filterProjects('ecom',this)">E-Commerce</button>
+        <button class="filter-btn" onclick="filterProjects('web',this)">Web Apps</button>
+        <button class="filter-btn" onclick="filterProjects('design',this)">UI/UX Design</button>
+        <button class="filter-btn" onclick="filterProjects('marketing',this)">Marketing</button>
+        <button class="filter-btn" onclick="filterProjects('btech',this)">B.Tech Projects</button>
+        <button class="filter-btn" onclick="filterProjects('automation',this)">Automation</button>
+      </div>
+      <div class="all-projects" id="projects-container"></div>
+    </div>
+  </section>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="social-icons">
+    <a href="mailto:ashamynampati2003@gmail.com" class="social-icon"><i class="ti ti-mail"></i></a>
+    <a href="https://wa.me/917075050382" target="_blank" class="social-icon"><i class="ti ti-brand-whatsapp"></i></a>
+  </div>
+  <div class="footer-links">
+    <a href="#" onclick="showPage('home')">Home</a>
+    <a href="#" onclick="showPage('projects')">Projects</a>
+    <a href="#" onclick="showPage('home');scrollToSection('about')">About</a>
+    <a href="#" onclick="showPage('home');scrollToSection('contact')">Contact</a>
+  </div>
+  <p>© 2025 <span>Mynampati Asha</span> · Full-Stack Web Developer · Built with ❤️</p>
+</footer>
+<script src="index.js"></script>
+</body>
+</html>
